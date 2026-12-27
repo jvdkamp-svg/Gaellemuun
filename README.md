@@ -30,6 +30,8 @@ Lokaal: `python3 -m http.server` in deze map en open `http://localhost:8000`.
 | `binnen.js` | interieurs, gemaakt zodra je bij een deur staat |
 | `spel.js` | besturing, verkeer, politie, opdrachten, opslaan |
 | `mens/`, `figuren-data.js` | mensen en opgenomen bewegingen uit Microsoft Rocketbox (MIT, zie `LICENTIE-ROCKETBOX.txt`) |
+| `geluid.js` | motoren, banden, voetstappen, sirenes, vogels en de kerkklok, ter plekke opgewekt |
+| `lucht/` | vijf luchten, bewerkt uit HDRI's van Poly Haven (CC0) |
 | `tex/` | gebakken materialen (kleur, reliëf) |
 | `sw.js` | bewaart het spel op het toestel; verhoog `VERSIE` bij elke update |
 
