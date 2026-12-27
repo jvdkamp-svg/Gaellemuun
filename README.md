@@ -29,6 +29,7 @@ Lokaal: `python3 -m http.server` in deze map en open `http://localhost:8000`.
 | `gebouwen.js`, `natuur.js`, `autos.js`, `figuren.js`, `wapens.js` | modellen |
 | `binnen.js` | interieurs, gemaakt zodra je bij een deur staat |
 | `spel.js` | besturing, verkeer, politie, opdrachten, opslaan |
+| `mens/`, `figuren-data.js` | mensen en opgenomen bewegingen uit Microsoft Rocketbox (MIT, zie `LICENTIE-ROCKETBOX.txt`) |
 | `tex/` | gebakken materialen (kleur, reliëf) |
 | `sw.js` | bewaart het spel op het toestel; verhoog `VERSIE` bij elke update |
 
