@@ -4,10 +4,10 @@ Een 3D-openwereldspel in de browser dat zich afspeelt in Genemuiden. Eigen spel 
 
 ## Spelen
 
-Zet GitHub Pages aan (Settings > Pages > Deploy from a branch > `main` / root) en open `https://<gebruikersnaam>.github.io/Gaellemuun/`.
+Open https://jvdkamp-svg.github.io/Gaellemuun/ in de browser. GitHub Pages staat op branch `main`, map `/docs`.
 Op een telefoon kun je het spel via "Zet op beginscherm" als app installeren. Alle bestanden blijven daarna op het toestel staan.
 
-Lokaal: `python3 -m http.server` in deze map en open `http://localhost:8000`.
+Lokaal: `python3 -m http.server` in de map `docs` en open `http://localhost:8000`.
 
 ## Besturing
 
