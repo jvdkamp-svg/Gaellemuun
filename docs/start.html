@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gaellemuun starten</title><style>body{font:18px system-ui;background:#13213a;color:#fff;padding:32px}a{color:#fff}</style></head><body><p id="t">Oude versie opruimen…</p><script>
+// ruimt een oude, bewaarde versie van het spel op en opent daarna de nieuwste; het opgeslagen spel blijft staan
+(async () => { try { for (const r of await navigator.serviceWorker?.getRegistrations() || []) if (r.scope.includes('/Gaellemuun/') || location.hostname === 'localhost') await r.unregister(); for (const k of await window.caches?.keys() || []) if (k.startsWith('gaellemuun-')) await caches.delete(k); for (const k of ['start', 'zuinig', 'stap', 'niveau']) localStorage.removeItem('gaellemuun-' + k); } catch (e) { } location.replace('index.html?v=' + Date.now()); })();
+</script></body></html>
