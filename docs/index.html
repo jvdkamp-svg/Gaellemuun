@@ -3,7 +3,7 @@
 <meta name="claude:search" content="Gaellemuun is een 3D open-worldspel in de browser dat zich afspeelt in Genemuiden, Overijssel. Je loopt door de straten, pakt auto's, fietst, schiet, ontwijkt de politie en doet opdrachten rond haven, hooibergen en tapijtfabrieken. Met huizen waar je in kunt, winkels, garages, dag en nacht, zon en regen, voor telefoon en computer. Je kunt het echte stratenplan van OpenStreetMap inladen. Open world actiespel, stadsspel.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icoon-192.png"><link rel="apple-touch-icon" href="icoon-192.png"><meta name="theme-color" content="#1b4c9c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;700;900&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light;--bord:#1b4c9c;--wit:#fbfaf5;--inkt:#13213a;--steen:#c4422c;--goud:#ffc43c}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}
@@ -67,13 +67,18 @@ details{margin-top:14px}summary{cursor:pointer;font-weight:700;padding:10px 0;mi
 <li><b>Telefoon:</b> duw de cirkel links een klein stukje om te wandelen en helemaal om te rennen. Met Ren ga je op volle snelheid. In de auto stuur je ermee. Rechts slepen is rondkijken; daarna draait het beeld vanzelf weer mee. Tik op je wapen om te wisselen en op het kaartje voor de grote kaart. Liggend speelt het fijnst.</li>
 <li><b>Computer:</b> WASD lopen en rijden, muis kijken, klik schieten, E instappen, deur openen, kopen, rechtermuisknop mikken, Shift rennen, spatie springen of handrem, Q wapen, H claxon, R radio, M kaart, P pauze.</li><li><b>Politie:</b> blijf uit het zicht en verlaat het blauwe zoekgebied op de kaart. Een huis in of een andere auto pakken helpt.</li></ul></details>
 <details><summary>Bronnen</summary><p>Mensen en bewegingen: Microsoft Rocketbox Avatar Library, © 2020 Microsoft, MIT-licentie. Luchten: Poly Haven (quarry_01, blouberg_sunrise_2, venice_sunset, moonless_golf), CC0, bewerkt. Kaart: Basisregistratie Adressen en Gebouwen (Kadaster, publiek domein), Nationaal Wegenbestand en Actueel Hoogtebestand Nederland (Rijkswaterstaat), straatnamen uit de Kadastrale Kaart (Kadaster, CC BY 4.0) en luchtfoto (Beeldmateriaal.nl via PDOK, CC BY 4.0), bewerkt. Gevels, auto's, bomen, texturen en geluid zijn voor dit spel gemaakt.</p></details>
-<details><summary>Echte kaart inladen (nu: <span id="kaartnaam">…</span>)</summary>
-<p>De meegeleverde kaart gebruikt echte straatnamen, maar de vorm van straten en huizen is geschat. Met een bestand van OpenStreetMap speel je op het echte stratenplan, met de echte gebouwen.</p>
+<details><summary>Eigen kaart inladen (nu: <span id="kaartnaam">…</span>)</summary>
+<p>De meegeleverde kaart is al het echte Genemuiden. Je kunt hier ook een kaartbestand van OpenStreetMap inladen.</p>
 <ol><li><a id="osmlink" href="#" target="_blank" rel="noopener">Open de kaartdata van Genemuiden</a>. Dat kan een minuut duren.</li><li>Bewaar de pagina als bestand (op een computer Ctrl+S).</li><li>Kies dat bestand hieronder.</li></ol>
-<div class="rij"><label class="kl" for="bestand">Kies kaartbestand</label><input type="file" id="bestand" accept=".json,.txt,application/json,text/plain"><button class="kl" id="terug" hidden>Terug naar nagebouwde kaart</button></div></details>
+<div class="rij"><label class="kl" for="bestand">Kies kaartbestand</label><input type="file" id="bestand" accept=".json,.txt,application/json,text/plain"><button class="kl" id="terug" hidden>Terug naar Genemuiden</button></div></details>
 <div id="status" role="status"></div></div></div>
-<script src="engine.js"></script><script src="natuur.js"></script><script src="gebouwen.js"></script><script src="figuren-data.js"></script><script src="figuren.js"></script><script src="autos.js"></script>
-<script src="wapens.js"></script><script src="geluid.js"></script>
-<script src="binnen.js"></script><script src="kaart-data.js"></script><script src="echt.js"></script><script src="wereld.js"></script><script src="spel.js"></script>
-<script>if ('serviceWorker' in navigator && /(\.github\.io|^localhost)$/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
+<script>
+// bestanden een voor een starten met voortgang; een haperende verbinding krijgt nog drie kansen
+(() => { const L = ['engine.js', 'natuur.js', 'gebouwen.js', 'figuren-data.js', 'figuren.js', 'autos.js', 'wapens.js', 'geluid.js', 'binnen.js', 'kaart-data.js', 'echt.js', 'wereld.js', 'spel.js'], k = document.getElementById('start'), st = document.getElementById('status'), wacht = t => new Promise(r => setTimeout(r, t)); k.disabled = true; k.style.opacity = .75;
+  for (const u of L) { const l = document.createElement('link'); l.rel = 'preload'; l.as = 'script'; l.href = u; document.head.append(l); }
+  const een = u => new Promise((ja, nee) => { const s = document.createElement('script'); s.src = u; s.onload = ja; s.onerror = () => { s.remove(); nee(Error(u)); }; document.body.append(s); });
+  (async () => { for (let i = 0; i < L.length; i++) { k.textContent = i === L.length - 1 ? 'Dorp bouwen…' : `Laden ${Math.round(i / L.length * 100)}%`; if (i === L.length - 1) await wacht(80); for (let n = 0; ; n++) try { await een(L[i]); break; } catch (e) { if (n >= 3) throw e; await wacht(900 * (n + 1)); } }
+    for (let n = 0; !window.SPEL && n < 600; n++) await wacht(100); if (!window.SPEL) return void (k.textContent = 'Starten lukt niet'); k.textContent = 'Speel'; k.disabled = false; k.style.opacity = ''; if ('serviceWorker' in navigator && /(\.github\.io|^localhost)$/.test(location.hostname)) setTimeout(() => navigator.serviceWorker.register('sw.js').catch(() => {}), window.SWNU ? 0 : 20000);
+  })().catch(() => { st.textContent = 'De verbinding viel weg tijdens het laden. Tik op Opnieuw laden.'; k.textContent = 'Opnieuw laden'; k.disabled = false; k.style.opacity = ''; k.onclick = () => location.reload(); }); })();
+</script>
 </body></html>
