@@ -1,5 +1,5 @@
 // Haalt altijd eerst de nieuwste versie op en bewaart wat gebruikt is; zonder internet speelt het spel uit die voorraad.
-const VERSIE = 'gaellemuun-20';
+const VERSIE = 'gaellemuun-21';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(l => Promise.all(l.filter(k => k.startsWith('gaellemuun-') && k !== VERSIE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => { if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
