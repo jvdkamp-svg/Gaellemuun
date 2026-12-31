@@ -38,7 +38,7 @@ const Extra = X => {
     // zoeklicht: volgt je, of zwaait rond de laatst bekende plek
     const L = PH.licht || (PH.licht = [c.x, 0, c.z]), w = X.tijd(), zx = PH.ziet ? S.x : o.op[0] + Math.sin(w * .7) * 26, zz = PH.ziet ? S.z : o.op[1] + Math.cos(w * .53) * 26; L[0] = lerp(L[0], zx, 1 - Math.exp(-3 * dt)); L[2] = lerp(L[2], zz, 1 - Math.exp(-3 * dt)); L[1] = PH.ziet ? S.auto?.y || 0 : 0;
   }
-  function politieBeeld(push, nacht) { if (!PH || PH.c.hp <= 0) return; const c = PH.c, L = PH.licht, a = [c.x + Math.sin(c.h) * 1.2, c.y + .4, c.z + Math.cos(c.h) * 1.2], dx = a[0] - L[0], dy = a[1] - L[1], dz = a[2] - L[2], d = Math.hypot(dx, dy, dz); if (d > 170 || d < 2) return; const yw = Math.atan2(dx, dz), pt = Math.acos(clamp(dy / d, -1, 1)), r = d * .075; push(kegel, M4.mul(M4.trs(L[0], L[1] + .05, L[2], yw), M4.trs(0, 0, 0, 0, pt, 0, r, d, r)), 0, 0, .02 + .045 * nacht, 1); push(plas, M4.trs(L[0], L[1] + .07, L[2], 0, 0, 0, r * 1.1, 1, r * 1.1), 0, 0, .03 + .055 * nacht, 1); }
+  function politieBeeld(push, nacht) { if (!PH || !PH.licht || PH.c.hp <= 0) return; const c = PH.c, L = PH.licht, a = [c.x + Math.sin(c.h) * 1.2, c.y + .4, c.z + Math.cos(c.h) * 1.2], dx = a[0] - L[0], dy = a[1] - L[1], dz = a[2] - L[2], d = Math.hypot(dx, dy, dz); if (d > 170 || d < 2) return; const yw = Math.atan2(dx, dz), pt = Math.acos(clamp(dy / d, -1, 1)), r = d * .075; push(kegel, M4.mul(M4.trs(L[0], L[1] + .05, L[2], yw), M4.trs(0, 0, 0, 0, pt, 0, r, d, r)), 0, 0, .02 + .045 * nacht, 1); push(plas, M4.trs(L[0], L[1] + .07, L[2], 0, 0, 0, r * 1.1, 1, r * 1.1), 0, 0, .03 + .055 * nacht, 1); }
 
   // ================= straatraces =================
   const RACES = [
