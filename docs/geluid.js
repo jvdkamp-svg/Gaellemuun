@@ -1,7 +1,7 @@
 // Geluid: alles wordt ter plekke opgewekt, er zijn geen opnames. Bronnen hebben een plek: links, rechts, dichtbij, ver, en een toonverschuiving bij voorbijrijden.
 const Geluid = (() => {
   // cilinders, stationair en maximaal toerental, versnellingen, diesel, grofheid, volume
-  const MOTOR = { hatch: [3, 850, 6200, 5, 0, .35, .8], sedan: [4, 800, 6000, 5, 0, .25, .75], station: [4, 820, 4600, 6, .7, .3, .85], cabrio: [4, 850, 7000, 5, 0, .4, .95], sport: [8, 900, 7600, 6, 0, .6, 1.25], suv: [6, 750, 5600, 6, .25, .3, .9], terrein: [8, 700, 4300, 5, .6, .7, 1.15], pickup: [6, 720, 4400, 5, .7, .55, 1.05], oldtimer: [2, 520, 4200, 4, .15, .9, .95], bus: [4, 800, 4300, 5, .9, .35, 1], politie: [5, 820, 6600, 6, 0, .4, 1], vracht: [6, 550, 2300, 8, 1, .6, 1.4], trekker: [3, 600, 2300, 6, 1, .9, 1.3] };
+  const MOTOR = { gulf: [4, 850, 6200, 6, 0, .3, .8], passant: [4, 800, 4600, 6, .7, .28, .85], transport: [4, 800, 4300, 6, .95, .4, 1], siesta: [3, 880, 6500, 5, 0, .42, .85], hengst: [8, 650, 6400, 6, 0, 1, 1.45], jarig: [3, 900, 6000, 5, 0, .25, .65], hilox: [4, 750, 4000, 6, 1, .7, 1.15], sjiek: [6, 680, 4600, 8, .45, .25, .95], orkano: [10, 950, 8400, 7, 0, .75, 1.4], ursus: [8, 700, 6600, 8, 0, .7, 1.3], tribuno: [8, 950, 8200, 7, 0, .5, 1.35], ravenna: [8, 800, 7500, 8, 0, .38, 1.15], bus: [4, 800, 4300, 6, .95, .4, 1], politie: [5, 820, 6600, 6, 0, .4, 1], trekker: [3, 600, 2300, 6, 1, .9, 1.3] };
   let ac, uit, buiten, demp, ruis, stem = [], sirene = [], band, wind, regen, piep, piepT, laag, hier = [0, 0, 0, 0], tMeeuw = 4, tVogel = 3, tStap = 0, klokUur = null, onder = 'a', tOnder = 0, vorigVoet = new Map();
   const knoop = (soort, o = {}) => { const n = ac['create' + soort](); for (const k in o) n[k] && typeof n[k] === 'object' && 'value' in n[k] ? n[k].value = o[k] : n[k] = o[k]; return n; };
   const lus = (doel, v = 1) => { const b = knoop('BufferSource', { buffer: ruis, loop: true, playbackRate: v }); b.connect(doel); b.start(0, Math.random() * 2); return b; };
@@ -50,7 +50,7 @@ const Geluid = (() => {
   // ondergrond opzoeken: asfalt, klinker, tegel, gras of water
   const grond = (W, x, z) => { if (W.nat(x, z)) return 'w'; let b = 1e9, s = null; for (const e of W.net.b) { const a = W.net.k[e.a], t = clamp((x - a.x) * e.ux + (z - a.z) * e.uz, 0, e.d), d = Math.hypot(x - a.x - e.ux * t, z - a.z - e.uz * t); if (d < b) { b = d; s = e.w; } } if (!s) return 'g'; const D = s.D, h = D.b / 2; return b < h ? D.m === 5 ? 'a' : 'c' : b < h + (D.stoep || 0) + .3 || W.wat(x, z) & 10 ? 't' : 'g'; };
   function tik(o, dt) { // o: S, autos, mensen, W, cam, camY, uur, weer, binnen, gas
-    if (!ac || ac.state !== 'running' || !o.cam) return; const { S, autos, W } = o, c = S.auto; hier = [...o.cam, o.camY]; const t = ac.currentTime, ik = c || S, snel = c ? Math.hypot(c.vx, c.vz) : 0, open_ = !c || c.T.smal || c.type === 'cabrio' || c.type === 'trekker';
+    if (!ac || ac.state !== 'running' || !o.cam) return; const { S, autos, W } = o, c = S.auto; hier = [...o.cam, o.camY]; const t = ac.currentTime, ik = c || S, snel = c ? Math.hypot(c.vx, c.vz) : 0, open_ = !c || c.T.smal || c.type === 'trekker';
     naar(demp.frequency, o.binnen ? 1300 : open_ ? 18000 : 4200, .15); naar(buiten.gain, o.binnen ? .5 : open_ ? 1 : .8, .15);
     tOnder -= dt; if (tOnder < 0) { tOnder = .22; onder = o.binnen ? 'h' : grond(W, ik.x, ik.z); }
     // motoren: eigen auto en de drie dichtstbijzijnde
