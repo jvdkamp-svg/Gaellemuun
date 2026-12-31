@@ -43,6 +43,7 @@ const Figuur = (() => {
       else {
         const rw = an.rw || 0, op = Math.sin(o.op || 0); if (rw > .02 && o.wapen) { const y = P[3][1], R_ = o.lang ? [-.15, y + .13 + op * .15, .26] : [-.09, y + .2 + op * .4, .53], L_ = o.lang ? [-.06, y + .12 + op * .38, .56] : [-.05, y + .16 + op * .4, .5]; ik(16, 17, 18, R_, o.lang ? [-1, -.5, -.2] : [-.6, -1, 0], rw, q => mixq(q, hand(q, [.1, op - .15, 1], 18), rw)); ik(7, 8, 9, L_, [.6, -1, 0], rw, q => mixq(q, hand(q, [-.35, op, 1]), rw)); }
         if (an.sl > .01) { const y = P[3][1], e = an.sl; ik(16, 17, 18, [-.05, y + .2, .62], [-1, -.6, 0], e, q => mixq(q, hand(q, [.05, 0, 1], 18), e)); ik(7, 8, 9, [.1, y + .12, .28], [.8, -1, 0], e * .8); }
+        if (o.praat > .02) { const y = P[3][1], w = o.praat * .85, f = tijd * 2.3 + (m.id || 0); ik(16, 17, 18, [-.16 - .05 * sin(f * .7), y - .02 + .07 * sin(f), .3 + .05 * cos(f * 1.3)], [-.7, -1, -.2], w, q => mixq(q, hand(q, [.35, .35 + .2 * sin(f), 1], 18), w)); if ((m.id | 0) % 3) ik(7, 8, 9, [.17 + .05 * sin(f * .8 + 1), y - .1 + .06 * cos(f * .9), .27], [.7, -1, -.2], w * .8, q => mixq(q, hand(q, [-.35, .3, 1]), w * .8)); }
         if (o.lucht > .05) for (const [s, i] of [[1, 11], [-1, 20]]) ik(i, i + 1, i + 2, plus(P[i + 2], [0, s > 0 ? .3 : .14, s > 0 ? .16 : -.12]), [s * .1, .2, 1], o.lucht);
       }
       const uit = new Float32Array(NB * 16), IB = fg.IB; for (let i = 0; i < NB; i++) mat(qm(Q[i], IB[i].q), plus(P[i], qv(Q[i], IB[i].p)), uit, i * 16); uit.hand = plus(P[18], qv(Q[18], B[19].o), .75); return uit;
