@@ -9,7 +9,7 @@ Bron: het document "Verbeterplan" van Johannes (versie van 1 januari 2027). Dit 
 - Stoppen als er geen groot verschil meer is, of na twee rondes zonder zichtbare vooruitgang; dan opschrijven wat niet goed is.
 - "Verbeterd" zonder beeld telt niet.
 - De Volksvaart Gulf komt pas in het spel als alle vijf onderdelen van de keuring gehaald zijn. Eisen nooit verlagen.
-- Fase 6 en verder pas na akkoord van Johannes op de Gulf.
+- Johannes heeft de Gulf goedgekeurd op 1 januari 2027. De Gulf is het voorbeeld voor de andere auto's.
 
 ## Bronnen
 - Wel: Wikimedia Commons, beeldbank RCE, PDOK, Mapillary. Niet: Google Maps of Street View, ook niet voor eigen gebruik.
@@ -30,7 +30,8 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 | 2 Drie bugs | 22 | klaar: 120 testritten tegen 20 palen, 0 keer erdoorheen; 289 naamborden, 0 op wegdek of parkeervak; 90 beelden slaan, 0 keer een wapen |
 | 3 Wapens en slaan | 23 | klaar, vier keuringsrondes. Laatste cijfers keurder: richten 7, slaan 6, trappen 6, wapen in de hand 5 (op speelafstand 7), reactie van geraakte 4 (daarna vallen opnieuw gemaakt, nog niet opnieuw gekeurd), knoppen 8. 42 combinaties van wapen en situatie: 0 fouten |
 | 4 Licht en kleur | 23 | klaar, drie keuringsrondes, geen groot verschil meer. Laatste cijfers: bewolkt 8, avondzon 6,5, regen 7,5, nacht 7, zon 6, contactschaduw 6,5, waas 7,5, kleur 6,5 |
-| 5 Volksvaart Gulf | 24 | bij de zesde keuring geslaagd op alle vijf onderdelen; wacht op akkoord van Johannes, daarna pas fase 6 |
+| 5 Volksvaart Gulf | 24 | bij de zesde keuring geslaagd op alle vijf onderdelen; akkoord van Johannes op 1 januari 2027, fase 6 mag beginnen |
+| 6 Volksvaart Passant | 25 | bij de tweede keuring geslaagd op alle vijf onderdelen |
 
 ## Keuring Volksvaart Gulf
 Eisen: maat hooguit 2% afwijking, omtrek zij minstens 96%, daklijn hooguit 5 cm, vijf van de vijf blinde paren, elk cijfer minstens 7, en goed op straat, in zon, regen en nacht.
@@ -46,7 +47,17 @@ Eisen: maat hooguit 2% afwijking, omtrek zij minstens 96%, daklijn hooguit 5 cm,
 
 Na keuring 3 is de carrosserie op een andere manier gebouwd: een fijn model met vouwen en naden, waarvan de lichtval in `gulf-lak.webp` en `gulf-lak2.webp` zit. `gulf-kleur.webp` bevat zelf getekende lampen en grille, geen foto's.
 
-Techniek: `gulf-data.js` (vorm), `gulf.js` (opbouw), materialen 60 tot en met 69 en de blokken `#ifdef GULF` in `engine.js`. Eigen auto 19.778 driehoeken, verkeer 5.536, verte 972. Telefoon haalt ongeveer 6 MB op.
+Techniek: `gulf-data.js` (vorm), `auto-model.js` (opbouw, tot versie 24 `gulf.js`), materialen 60 tot en met 69 en de blokken `#ifdef GULF` in `engine.js`. Eigen auto 19.778 driehoeken, verkeer 5.536, verte 972. Telefoon haalt ongeveer 6 MB op.
+
+## Keuringen fase 6
+Zelfde eisen als bij de Gulf. Volgorde cijfers: verhouding, gladheid, voorkant, achterkant, wielen, glas, lak, details.
+
+| Auto | Keuring | Cijfers | Blind | Maat en omtrek | In het spel | Uitslag |
+| --- | --- | --- | --- | --- | --- | --- |
+| Passant | 1 | 8 / 6,5 / 6,5 / 7,5 / 7 / 7 / 6 / 6,5 | 5 van 5 | lengte +1,0%, breedte -0,6%, hoogte -1,4%, wielbasis 0%; omtrek 98,0%; daklijn 1,3 cm | goed | gezakt |
+| Passant | 2 | 8,5 / 7 / 7,5 / 7 / 7 / 7 / 7 / 7 | 5 van 5 | zelfde | goed | geslaagd |
+
+Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto alleen `<soort>-data.js` en drie `<soort>-*.webp`. Platen laden pas binnen 60 m; de telefoon bewaart er hooguit drie. Passant: 19.990 / 5.476 / 924 driehoeken.
 
 ## Vergelijkbare foto's (geen vrije foto van de plek zelf)
 - Kievit: RijtjeshuizenHattem.jpg (BakkeBaarend, CC BY-SA 4.0), rijtjeshuizen uit dezelfde tijd in Hattem.
@@ -56,5 +67,6 @@ Techniek: `gulf-data.js` (vorm), `gulf.js` (opbouw), materialen 60 tot en met 69
 - Van heel dichtbij sluiten de handen niet overal strak om een lang wapen.
 - Zonnig weer: bestrating en lucht zijn nog iets te licht; schaduwen van dunne palen zijn vaag.
 - Gulf: de lak oogt van dichtbij nog als satijn (cijfer 7), glas spiegelt minder dan echt, koplampen lijken van dichtbij getekend, de kentekentekst staat iets links van het midden, 's nachts staat een vage groene vlek op de achterklep, en de losse velgen uit de garage zijn nog het oude model.
+- Passant: vouw in de achterklep vlekkerig, dakreling zwak, koplampen en mistlampen van dichtbij vlak.
 - Nooit getest op een echte iPhone, alleen op telefoonformaat in een testbrowser. Geluid is nooit beluisterd.
 - Lage tuinhekjes en hagen hebben geen botsvorm.
