@@ -83,6 +83,8 @@ Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto allee
 - Zonnig weer: bestrating en lucht zijn nog iets te licht; schaduwen van dunne palen zijn vaag.
 - Gulf: de lak oogt van dichtbij nog als satijn (cijfer 7), glas spiegelt minder dan echt, koplampen lijken van dichtbij getekend, de kentekentekst staat iets links van het midden, 's nachts staat een vage groene vlek op de achterklep, en de losse velgen uit de garage zijn nog het oude model.
 - Passant: vouw in de achterklep vlekkerig, dakreling zwak, koplampen en mistlampen van dichtbij vlak.
+- Siësta: binnenwerk koplamp oogt getekend, randen mistlamp en achterbumper hoekig.
+- Sjiek: omtrek zij 95,2% bij een eis van 96%. Van het verschil zit ongeveer 2,3% in stukken die op de meetfoto achter gras of in zwarte schaduw liggen (verre wielen, onderkant banden). De meting is niet aangepast; de auto staat niet in het spel.
 - Transport: koplampen te donker, bandprofiel te grof. Jarig: harde witte zonvlek op de lampen, zwarte delen achter vlak.
 - Nooit getest op een echte iPhone, alleen op telefoonformaat in een testbrowser. Geluid is nooit beluisterd.
 - Lage tuinhekjes en hagen hebben geen botsvorm.
