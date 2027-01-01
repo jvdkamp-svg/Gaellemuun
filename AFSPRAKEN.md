@@ -33,6 +33,7 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 | 5 Volksvaart Gulf | 24 | bij de zesde keuring geslaagd op alle vijf onderdelen; akkoord van Johannes op 1 januari 2027, fase 6 mag beginnen |
 | 6 Volksvaart Passant | 25 | bij de tweede keuring geslaagd op alle vijf onderdelen |
 | 6 Volksvaart Transport en Toyama Jarig | 26 | geslaagd op alle vijf onderdelen |
+| 6 Fjord Siësta; natte lak spiegelt rustiger | 27 | geslaagd op alle vijf onderdelen |
 
 ## Keuring Volksvaart Gulf
 Eisen: maat hooguit 2% afwijking, omtrek zij minstens 96%, daklijn hooguit 5 cm, vijf van de vijf blinde paren, elk cijfer minstens 7, en goed op straat, in zon, regen en nacht.
@@ -62,6 +63,14 @@ Zelfde eisen als bij de Gulf. Volgorde cijfers: verhouding, gladheid, voorkant, 
 | Transport | 3 | 8,5 / 7,5 / 7,5 / 7,5 / 7,5 / 7,5 / 7 / 7,5 | 5 van 5 | lengte +0,6%, breedte +1,5%, hoogte +0,2%, wielbasis 0%; omtrek 98,2%; daklijn 3,6 cm | straat, zon en nacht ja, regen nee | gezakt |
 | Transport | 4 | 9 / 8 / 7 / 8 / 7,5 / 7,5 / 8 / 8 | 5 van 5 | lengte +0,6%, breedte +1,5%, hoogte +0,2%, wielbasis 0%; omtrek 98,2%; daklijn 3,6 cm | straat, zon, regen en nacht ja | geslaagd |
 | Jarig | 1 | 8,5 / 7,5 / 8 / 7,5 / 7 / 7,5 / 7 / 7 | 5 van 5 | lengte +0,3%, breedte -0,1%, hoogte -0,5%, wielbasis 0%; omtrek 97,5%; daklijn 4,5 cm | straat, zon, regen en nacht ja | geslaagd |
+| Siesta | 1 | 8 / 7,5 / 7 / 7,5 / 7 / 7,5 / 6,5 / 7 | 5 van 5 | lengte +0,5%, breedte -1,7%, hoogte +0,1%, wielbasis 0%; omtrek 98,2%; daklijn 1,2 cm | straat, zon, regen en nacht ja | gezakt |
+| Siesta | 2 | 8 / 7 / 7 / 7,5 / 7 / 7 / 6,5 / 7 | 5 van 5 | lengte +0,5%, breedte -1,7%, hoogte +0,1%, wielbasis 0%; omtrek 98,2%; daklijn 0,9 cm | straat, zon, regen en nacht ja | gezakt |
+| Siesta | 3 | 8 / 7,5 / 7 / 7,5 / 6 / 7,5 / 7 / 6,5 | 5 van 5 | lengte +0,5%, breedte -1,7%, hoogte +0,1%, wielbasis 0%; omtrek 98,2%; daklijn 1,5 cm | straat, zon, regen en nacht ja | gezakt |
+| Siesta | 4 | 8,5 / 7,5 / 7 / 8 / 7 / 7,5 / 7,5 / 7,5 | 5 van 5 | lengte +0,5%, breedte -1,7%, hoogte +0,1%, wielbasis 0%; omtrek 98,1%; daklijn 1,5 cm | straat, zon, regen en nacht ja | geslaagd |
+| Hengst | 1 | 8 / 6,5 / 7 / 7 / 7 / 7 / 6,5 / 6,5 | 5 van 5 | lengte +0,5%, breedte -0,1%, hoogte -0,1%, wielbasis 0%; omtrek 96,3%; daklijn 3,3 cm | straat, zon en nacht ja, regen nee | gezakt |
+| Hengst | 2 | 7,5 / 5,5 / 6 / 6 / 6,5 / 6,5 / 6 / 5,5 | 5 van 5 | lengte +0,5%, breedte -0,4%, hoogte -0,1%, wielbasis 0%; omtrek 96,5%; daklijn 4,0 cm | straat en nacht voor ja; zon, regen en nacht achter nee | gezakt |
+| Hilox | 1 | 7,5 / 6 / 6,5 / 6,5 / 5,5 / 6,5 / 6 / 6 | 5 van 5 | maten binnen 2%; omtrek 96,4%; daklijn 4,9 cm | straat, zon en nacht ja, regen nee | gezakt |
+| Orkano | 1 | 7 / 6 / 7 / 6 / 6 / 5,5 / 5,5 / 5,5 | 5 van 5 | lengte +0,8%, breedte +0,4%, hoogte -0,4%, wielbasis 0%; omtrek 96,6%; daklijn 1,7 cm | straat, zon en nacht ja, regen nee | gezakt |
 
 Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto alleen `<soort>-data.js` en drie `<soort>-*.webp`. Platen laden pas binnen 60 m; de telefoon bewaart er hooguit drie. Passant: 19.990 / 5.476 / 924 driehoeken.
 
