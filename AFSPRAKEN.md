@@ -30,6 +30,23 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 | 2 Drie bugs | 22 | klaar: 120 testritten tegen 20 palen, 0 keer erdoorheen; 289 naamborden, 0 op wegdek of parkeervak; 90 beelden slaan, 0 keer een wapen |
 | 3 Wapens en slaan | 23 | klaar, vier keuringsrondes. Laatste cijfers keurder: richten 7, slaan 6, trappen 6, wapen in de hand 5 (op speelafstand 7), reactie van geraakte 4 (daarna vallen opnieuw gemaakt, nog niet opnieuw gekeurd), knoppen 8. 42 combinaties van wapen en situatie: 0 fouten |
 | 4 Licht en kleur | 23 | klaar, drie keuringsrondes, geen groot verschil meer. Laatste cijfers: bewolkt 8, avondzon 6,5, regen 7,5, nacht 7, zon 6, contactschaduw 6,5, waas 7,5, kleur 6,5 |
+| 5 Volksvaart Gulf | 24 | bij de zesde keuring geslaagd op alle vijf onderdelen; wacht op akkoord van Johannes, daarna pas fase 6 |
+
+## Keuring Volksvaart Gulf
+Eisen: maat hooguit 2% afwijking, omtrek zij minstens 96%, daklijn hooguit 5 cm, vijf van de vijf blinde paren, elk cijfer minstens 7, en goed op straat, in zon, regen en nacht.
+
+| Keuring | Verhouding | Gladheid | Voorkant | Achterkant | Wielen | Glas | Lak | Details | Blind | Maat en omtrek | In het spel | Uitslag |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 8,5 | 5,5 | 7 | 6,5 | 5,5 | 5 | 5,5 | 6 | 5 van 5 | lengte +0,5%, breedte +1,5%, hoogte 0%, wielbasis 0%; omtrek 97,7%; daklijn 3,2 cm | zon ja, regen ja, nacht nee | gezakt |
+| 2 | 8,5 | 7 | 7 | 7 | 6,5 | 5,5 | 6 | 6,5 | 5 van 5 | lengte +0,5%, breedte +1,7%, hoogte +0,1%, wielbasis 0%; omtrek 97,2%; daklijn 4,9 cm | zon ja, regen ja, nacht van achteren ja, van voren nee | gezakt |
+| 3 | 8,5 | 7 | 7 | 7,5 | 7,5 | 6,5 | 6,5 | 6,5 | 5 van 5 | lengte +0,5%, breedte +1,7%, hoogte +0,1%, wielbasis 0%; omtrek 97,4%; daklijn 3,5 cm | straat, zon, regen en nacht ja | gezakt |
+| 4 | 8 | 6,5 | 7,5 | 7,5 | 7 | 6,5 | 6 | 7 | 5 van 5 | lengte +0,5%, breedte +1,7%, hoogte +0,1%, wielbasis 0%; omtrek 97,4%; daklijn 3,5 cm | straat, zon, regen en nacht ja | gezakt |
+| 5 | 9 | 7,5 | 7,5 | 8 | 7 | 6,5 | 6,5 | 7 | 5 van 5 | lengte +0,5%, breedte +1,7%, hoogte +0,1%, wielbasis 0%; omtrek 97,4%; daklijn 3,5 cm | straat, zon, regen en nacht ja | gezakt |
+| 6 | 9 | 8 | 8 | 8,5 | 8,5 | 7,5 | 7 | 7,5 | 5 van 5 | lengte +0,5%, breedte +1,7%, hoogte +0,1%, wielbasis 0%; omtrek 97,3%; daklijn 3,5 cm | straat, zon, regen en nacht ja | geslaagd |
+
+Na keuring 3 is de carrosserie op een andere manier gebouwd: een fijn model met vouwen en naden, waarvan de lichtval in `gulf-lak.webp` en `gulf-lak2.webp` zit. `gulf-kleur.webp` bevat zelf getekende lampen en grille, geen foto's.
+
+Techniek: `gulf-data.js` (vorm), `gulf.js` (opbouw), materialen 60 tot en met 69 en de blokken `#ifdef GULF` in `engine.js`. Eigen auto 19.778 driehoeken, verkeer 5.536, verte 972. Telefoon haalt ongeveer 6 MB op.
 
 ## Vergelijkbare foto's (geen vrije foto van de plek zelf)
 - Kievit: RijtjeshuizenHattem.jpg (BakkeBaarend, CC BY-SA 4.0), rijtjeshuizen uit dezelfde tijd in Hattem.
@@ -38,5 +55,6 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 ## Bekend en nog niet goed
 - Van heel dichtbij sluiten de handen niet overal strak om een lang wapen.
 - Zonnig weer: bestrating en lucht zijn nog iets te licht; schaduwen van dunne palen zijn vaag.
+- Gulf: de lak oogt van dichtbij nog als satijn (cijfer 7), glas spiegelt minder dan echt, koplampen lijken van dichtbij getekend, de kentekentekst staat iets links van het midden, 's nachts staat een vage groene vlek op de achterklep, en de losse velgen uit de garage zijn nog het oude model.
 - Nooit getest op een echte iPhone, alleen op telefoonformaat in een testbrowser. Geluid is nooit beluisterd.
 - Lage tuinhekjes en hagen hebben geen botsvorm.
