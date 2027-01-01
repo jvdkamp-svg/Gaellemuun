@@ -28,7 +28,15 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 | --- | --- | --- |
 | 1 Reservekopie en beginfoto's | 21 | klaar, reservekopie in branch `reserve-versie-21` |
 | 2 Drie bugs | 22 | klaar: 120 testritten tegen 20 palen, 0 keer erdoorheen; 289 naamborden, 0 op wegdek of parkeervak; 90 beelden slaan, 0 keer een wapen |
+| 3 Wapens en slaan | 23 | klaar, vier keuringsrondes. Laatste cijfers keurder: richten 7, slaan 6, trappen 6, wapen in de hand 5 (op speelafstand 7), reactie van geraakte 4 (daarna vallen opnieuw gemaakt, nog niet opnieuw gekeurd), knoppen 8. 42 combinaties van wapen en situatie: 0 fouten |
+| 4 Licht en kleur | 23 | klaar, drie keuringsrondes, geen groot verschil meer. Laatste cijfers: bewolkt 8, avondzon 6,5, regen 7,5, nacht 7, zon 6, contactschaduw 6,5, waas 7,5, kleur 6,5 |
+
+## Vergelijkbare foto's (geen vrije foto van de plek zelf)
+- Kievit: RijtjeshuizenHattem.jpg (BakkeBaarend, CC BY-SA 4.0), rijtjeshuizen uit dezelfde tijd in Hattem.
+- Zevenhont: Coenecoop Bedrijventerrein - 2020 (1).jpg (AdriaanRo, CC BY-SA 4.0), bedrijventerrein in Waddinxveen.
 
 ## Bekend en nog niet goed
+- Van heel dichtbij sluiten de handen niet overal strak om een lang wapen.
+- Zonnig weer: bestrating en lucht zijn nog iets te licht; schaduwen van dunne palen zijn vaag.
 - Nooit getest op een echte iPhone, alleen op telefoonformaat in een testbrowser. Geluid is nooit beluisterd.
 - Lage tuinhekjes en hagen hebben geen botsvorm.
