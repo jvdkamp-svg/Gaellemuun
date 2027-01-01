@@ -32,6 +32,7 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 | 4 Licht en kleur | 23 | klaar, drie keuringsrondes, geen groot verschil meer. Laatste cijfers: bewolkt 8, avondzon 6,5, regen 7,5, nacht 7, zon 6, contactschaduw 6,5, waas 7,5, kleur 6,5 |
 | 5 Volksvaart Gulf | 24 | bij de zesde keuring geslaagd op alle vijf onderdelen; akkoord van Johannes op 1 januari 2027, fase 6 mag beginnen |
 | 6 Volksvaart Passant | 25 | bij de tweede keuring geslaagd op alle vijf onderdelen |
+| 6 Volksvaart Transport en Toyama Jarig | 26 | geslaagd op alle vijf onderdelen |
 
 ## Keuring Volksvaart Gulf
 Eisen: maat hooguit 2% afwijking, omtrek zij minstens 96%, daklijn hooguit 5 cm, vijf van de vijf blinde paren, elk cijfer minstens 7, en goed op straat, in zon, regen en nacht.
@@ -56,6 +57,11 @@ Zelfde eisen als bij de Gulf. Volgorde cijfers: verhouding, gladheid, voorkant, 
 | --- | --- | --- | --- | --- | --- | --- |
 | Passant | 1 | 8 / 6,5 / 6,5 / 7,5 / 7 / 7 / 6 / 6,5 | 5 van 5 | lengte +1,0%, breedte -0,6%, hoogte -1,4%, wielbasis 0%; omtrek 98,0%; daklijn 1,3 cm | goed | gezakt |
 | Passant | 2 | 8,5 / 7 / 7,5 / 7 / 7 / 7 / 7 / 7 | 5 van 5 | zelfde | goed | geslaagd |
+| Transport | 1 | 9 / 6,5 / 7 / 7 / 7,5 / 7 / 6 / 7 | 5 van 5 | lengte +0,6%, breedte +1,6%, hoogte +0,1%, wielbasis 0%; omtrek 98,1%; daklijn 3,7 cm | straat, zon en regen ja, nacht van voren ja, van achteren nee | gezakt |
+| Transport | 2 | 9 / 7,5 / 7 / 6,5 / 7,5 / 7 / 6 / 7 | 5 van 5 | lengte +0,6%, breedte +1,5%, hoogte +0,2%, wielbasis 0%; omtrek 98,2%; daklijn 3,6 cm | straat, zon, regen en nacht ja | gezakt |
+| Transport | 3 | 8,5 / 7,5 / 7,5 / 7,5 / 7,5 / 7,5 / 7 / 7,5 | 5 van 5 | lengte +0,6%, breedte +1,5%, hoogte +0,2%, wielbasis 0%; omtrek 98,2%; daklijn 3,6 cm | straat, zon en nacht ja, regen nee | gezakt |
+| Transport | 4 | 9 / 8 / 7 / 8 / 7,5 / 7,5 / 8 / 8 | 5 van 5 | lengte +0,6%, breedte +1,5%, hoogte +0,2%, wielbasis 0%; omtrek 98,2%; daklijn 3,6 cm | straat, zon, regen en nacht ja | geslaagd |
+| Jarig | 1 | 8,5 / 7,5 / 8 / 7,5 / 7 / 7,5 / 7 / 7 | 5 van 5 | lengte +0,3%, breedte -0,1%, hoogte -0,5%, wielbasis 0%; omtrek 97,5%; daklijn 4,5 cm | straat, zon, regen en nacht ja | geslaagd |
 
 Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto alleen `<soort>-data.js` en drie `<soort>-*.webp`. Platen laden pas binnen 60 m; de telefoon bewaart er hooguit drie. Passant: 19.990 / 5.476 / 924 driehoeken.
 
@@ -68,5 +74,6 @@ Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto allee
 - Zonnig weer: bestrating en lucht zijn nog iets te licht; schaduwen van dunne palen zijn vaag.
 - Gulf: de lak oogt van dichtbij nog als satijn (cijfer 7), glas spiegelt minder dan echt, koplampen lijken van dichtbij getekend, de kentekentekst staat iets links van het midden, 's nachts staat een vage groene vlek op de achterklep, en de losse velgen uit de garage zijn nog het oude model.
 - Passant: vouw in de achterklep vlekkerig, dakreling zwak, koplampen en mistlampen van dichtbij vlak.
+- Transport: koplampen te donker, bandprofiel te grof. Jarig: harde witte zonvlek op de lampen, zwarte delen achter vlak.
 - Nooit getest op een echte iPhone, alleen op telefoonformaat in een testbrowser. Geluid is nooit beluisterd.
 - Lage tuinhekjes en hagen hebben geen botsvorm.
