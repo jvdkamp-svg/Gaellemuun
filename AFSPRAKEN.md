@@ -34,6 +34,7 @@ Van Kievit en Zevenhont is geen vrije foto gevonden. Daar geldt een vergelijkbaa
 | 6 Volksvaart Passant | 25 | bij de tweede keuring geslaagd op alle vijf onderdelen |
 | 6 Volksvaart Transport en Toyama Jarig | 26 | geslaagd op alle vijf onderdelen |
 | 6 Fjord Siësta; natte lak spiegelt rustiger | 27 | geslaagd op alle vijf onderdelen |
+| 6 Betere banden, chroom, lak, ruiten en lampgloed voor alle nieuwe auto's | 28 | blind oud tegen nieuw: 9 van de 9 keer nieuw gekozen; lak op portieren mag iets minder dof |
 
 ## Keuring Volksvaart Gulf
 Eisen: maat hooguit 2% afwijking, omtrek zij minstens 96%, daklijn hooguit 5 cm, vijf van de vijf blinde paren, elk cijfer minstens 7, en goed op straat, in zon, regen en nacht.
@@ -71,6 +72,31 @@ Zelfde eisen als bij de Gulf. Volgorde cijfers: verhouding, gladheid, voorkant, 
 | Hengst | 2 | 7,5 / 5,5 / 6 / 6 / 6,5 / 6,5 / 6 / 5,5 | 5 van 5 | lengte +0,5%, breedte -0,4%, hoogte -0,1%, wielbasis 0%; omtrek 96,5%; daklijn 4,0 cm | straat en nacht voor ja; zon, regen en nacht achter nee | gezakt |
 | Hilox | 1 | 7,5 / 6 / 6,5 / 6,5 / 5,5 / 6,5 / 6 / 6 | 5 van 5 | maten binnen 2%; omtrek 96,4%; daklijn 4,9 cm | straat, zon en nacht ja, regen nee | gezakt |
 | Orkano | 1 | 7 / 6 / 7 / 6 / 6 / 5,5 / 5,5 / 5,5 | 5 van 5 | lengte +0,8%, breedte +0,4%, hoogte -0,4%, wielbasis 0%; omtrek 96,6%; daklijn 1,7 cm | straat, zon en nacht ja, regen nee | gezakt |
+| Hengst | 3 | 7,5 / 5,5 / 6,5 / 6,5 / 6 / 6,5 / 6 / 6 | 5 van 5 | lengte +0,5%, breedte -0,4%, hoogte -0,1%, wielbasis 0%; omtrek 96,7%; daklijn 3,8 cm | straat, zon, regen en nacht ja | gezakt |
+| Hengst | 4 | 7,5 / 6,5 / 6,5 / 7,5 / 7 / 6,5 / 6 / 6,5 | 5 van 5 | maten binnen 2%; omtrek 96,8%; daklijn 3,8 cm | straat, zon, regen en nacht ja | gezakt |
+| Hengst | 5 | 7,5 / 6,5 / 7 / 6,5 / 7 / 6,5 / 6,5 / 6,5 | niet gedaan | maten binnen 2%; omtrek 96,7%; daklijn 4,3 cm | straat, zon, regen en nacht ja | gezakt |
+| Hengst | 6 | 7,5 / 6,5 / 6,5 / 7 / 7,5 / 7 / 6,5 / 6,5 | niet gedaan | binnen 2%; omtrek 96,7%; daklijn 4,3 cm | straat, zon, regen en nacht ja | gezakt |
+| Hilox | 2 | 8 / 6,5 / 7 / 7 / 6,5 / 6 / 6,5 / 6 | niet gedaan | maten binnen 2%; omtrek 95,1% (te laag); daklijn 5,1 cm (te hoog) | straat, zon, regen en nacht ja | gezakt |
+| Hilox | 3 | 8 / 6,5 / 7 / 6,5 / 6,5 / 6 / 6,5 / 6,5 | 5 van 5 | lengte +1,0%, hoogte -1,1%; omtrek 96,4%; daklijn 3,6 cm | straat, zon, regen en nacht ja | gezakt |
+| Hilox | 4 | 7,5 / 6,5 / 7 / 6,5 / 6 / 6,5 / 6,5 / 6 | 5 van 5 | maten binnen 2%; omtrek 96,4%; daklijn 3,6 cm | straat, zon, regen en nacht ja | gezakt |
+| Hilox | 5 | 8 / 7 / 7 / 6,5 / 7 / 7 / 7 / 6,5 | niet gedaan | lengte +0,9%, breedte -1,0%, hoogte -1,1%; omtrek 96,5%; daklijn 3,6 cm | straat, zon, regen en nacht ja | gezakt |
+| Hilox | 6 | 8 / 7 / 7 / 6,5 / 7,5 / 6,5 / 7 / 7 | niet gedaan | lengte +1,3%, breedte -0,4%, hoogte -1,1%; omtrek 96,5%; daklijn 3,6 cm | straat, zon, regen en nacht ja | gezakt |
+| Orkano | 2 | 7,5 / 6,5 / 7 / 6,5 / 6,5 / 6 / 6,5 / 6 | 5 van 5 | lengte +0,6%, breedte +1,0%, hoogte -0,2%, wielbasis 0%; omtrek 96,7%; daklijn 1,7 cm | straat, zon, regen en nacht ja | gezakt |
+| Orkano | 3 | 7,5 / 6 / 7 / 7 / 7 / 6,5 / 6 / 6 | 5 van 5 | lengte +0,6%, breedte +0,4%, hoogte -0,2%, wielbasis 0%; omtrek 97,1%; daklijn 1,7 cm | straat, zon, regen en nacht achter ja, nacht voor nee | gezakt |
+| Orkano | 4 | 7,5 / 6,5 / 7 / 7 / 6,5 / 6,5 / 6 / 6,5 | 5 van 5 | lengte +0,8%, breedte -0,2%, hoogte -0,2%, wielbasis 0%; omtrek 97,1%; daklijn 1,7 cm | straat, zon, regen en nacht ja | gezakt |
+| Orkano | 5 | 7,5 / 6,5 / 7 / 6,5 / 6,5 / 6 / 6 / 6 | niet gedaan | lengte +1,2%, hoogte -0,1%, wielbasis 0%; omtrek 97,1%; daklijn 1,8 cm | straat, zon, regen en nacht ja | gezakt |
+| Orkano | 6 | 7,5 / 7 / 6,5 / 7 / 7 / 6,5 / 6,5 / 6 | niet gedaan | lengte, breedte, hoogte en wielbasis binnen 2%; omtrek 97,1%; daklijn onder 5 cm | straat, zon, regen en nacht ja | gezakt |
+| Ursus | 1 | 7,5 / 5 / 6,5 / 6,5 / 7 / 6,5 / 5 / 6 | 5 van 5 | lengte -0,4%, breedte -0,3%, hoogte -1,0%, wielbasis 0%; omtrek 98,0%; daklijn 2,0 cm | straat en nacht achter ja; zon, regen en nacht voor nee | gezakt |
+| Ursus | 2 | 7,5 / 6 / 7 / 7 / 7 / 6,5 / 6 / 6,5 | niet gedaan | maten binnen 1%; omtrek 98,1%; daklijn 2,0 cm | straat, zon, regen en nacht ja | gezakt |
+| Ursus | 3 | 8 / 6,5 / 7 / 7 / 7 / 7 / 6 / 7 | niet gedaan | lengte -0,3%, breedte +0,3%, hoogte -1,0%; omtrek 98,1%; daklijn 2,0 cm | straat, zon, regen en nacht ja | gezakt |
+| Ursus | 4 | 8 / 6,5 / 6,5 / 7 / 7 / 7 / 6,5 / 7 | niet gedaan | lengte -0,6%, breedte +0,9%, hoogte -1,0%; omtrek 97,9%; daklijn 2,0 cm | straat, zon, regen en nacht ja | gezakt |
+| Sjiek | 1 | - / - / - / - / - / - / - / - | niet gedaan | maten binnen 2%; omtrek 94,5% (te laag); daklijn 4,4 cm | niet gekeurd, gezakt op de meting | gezakt |
+| Sjiek | 2 | 7,5 / 6 / 6,5 / 6,5 / 5,5 / 6 / 6 / 6 | 5 van 5 | lengte +0,2%, breedte +1,1%, hoogte -1,7%, wielbasis 0%; omtrek 95,2% (te laag); daklijn 2,9 cm | straat, regen en nacht ja, zon nee | gezakt |
+| Sjiek | 3 | 7,5 / 6,5 / 6,5 / 7 / 7 / 5,5 / 6,5 / 6,5 | niet gedaan | maten binnen 2%; omtrek 95,4% (te laag); daklijn 2,9 cm | straat, regen en nacht ja, zon nee | gezakt |
+| Sjiek | 4 | 8 / 7 / 7 / 7 / 6,5 / 6 / 7 / 6,5 | niet gedaan | lengte -0,3%, breedte -0,4%, hoogte -1,7%; omtrek 95,4% (te laag, minimaal 96%); daklijn 3,0 cm | straat, zon, regen en nacht ja | gezakt |
+| Sjiek | 5 | 8 / 7 / 6,5 / 7 / 7,5 / 6,5 / 7 / 6,5 | niet gedaan | lengte -0,3%, breedte -0,4%, hoogte -2,0%; omtrek 95,4% (te laag, minimaal 96%); daklijn 2,9 cm | straat, zon, regen en nacht ja | gezakt |
+| Tribuno | 1 | 7,5 / 6,5 / 6,5 / 7 / 6,5 / 6,5 / 6,5 / 6,5 | niet gedaan | lengte, breedte en wielbasis 0%, hoogte -0,6%; omtrek 96,6%; daklijn 3,2 cm | straat, zon, regen en nacht ja | gezakt |
+| Ravenna | 1 | 7,5 / 6,5 / 6,5 / 6,5 / 7 / 6,5 / 6,5 / 6 | niet gedaan | lengte -0,3%, breedte +1,2%, hoogte -0,8%, wielbasis 0%; omtrek 96,9%; daklijn 1,4 cm | straat, zon, regen en nacht ja | gezakt |
 
 Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto alleen `<soort>-data.js` en drie `<soort>-*.webp`. Platen laden pas binnen 60 m; de telefoon bewaart er hooguit drie. Passant: 19.990 / 5.476 / 924 driehoeken.
 
@@ -84,7 +110,9 @@ Techniek vanaf versie 25: `auto-model.js` bouwt elke nieuwe auto; per auto allee
 - Gulf: de lak oogt van dichtbij nog als satijn (cijfer 7), glas spiegelt minder dan echt, koplampen lijken van dichtbij getekend, de kentekentekst staat iets links van het midden, 's nachts staat een vage groene vlek op de achterklep, en de losse velgen uit de garage zijn nog het oude model.
 - Passant: vouw in de achterklep vlekkerig, dakreling zwak, koplampen en mistlampen van dichtbij vlak.
 - Siësta: binnenwerk koplamp oogt getekend, randen mistlamp en achterbumper hoekig.
-- Sjiek: omtrek zij 95,2% bij een eis van 96%. Van het verschil zit ongeveer 2,3% in stukken die op de meetfoto achter gras of in zwarte schaduw liggen (verre wielen, onderkant banden). De meting is niet aangepast; de auto staat niet in het spel.
+- Hengst, Orkano en Hilox zijn zes keer gekeurd en net niet geslaagd (laagste cijfer 6 of 6,5). Ze staan niet in het spel; beelden en cijfers staan op de voortgangspagina.
+- Hilox: dak en bakrand zijn ongeveer 2 cm lager dan op de schuine foto's, om de zijfoto te volgen.
+- Sjiek: omtrek zij 95,4% bij een eis van 96%. Van het verschil zit ongeveer 2,3% in stukken die op de meetfoto achter gras of in zwarte schaduw liggen (verre wielen, onderkant banden). De meting is niet aangepast; de auto staat niet in het spel.
 - Transport: koplampen te donker, bandprofiel te grof. Jarig: harde witte zonvlek op de lampen, zwarte delen achter vlak.
 - Nooit getest op een echte iPhone, alleen op telefoonformaat in een testbrowser. Geluid is nooit beluisterd.
 - Lage tuinhekjes en hagen hebben geen botsvorm.
